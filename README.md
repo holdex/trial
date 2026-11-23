@@ -22,6 +22,7 @@ and the best candidates rise to the top.
 | Developer Relations (DevRel) | 9 | [Apply →](https://github.com/holdex/trial/issues/new?template=job-application.yml) |
 | DevOps Engineer | 9 | [Apply →](https://github.com/holdex/trial/issues/new?template=job-application.yml) |
 | Partner (Entrepreneur in Residence) | 6 | [Apply →](https://github.com/holdex/trial/issues/new?template=job-application.yml) |
+| Partnership Lead | 1 | [Apply →](https://github.com/holdex/trial/issues/new?template=job-application.yml) |
 | Other | 1 | [Apply →](https://github.com/holdex/trial/issues/new?template=job-application.yml) |
 | Executive Assistant | 1 | [Apply →](https://github.com/holdex/trial/issues/new?template=job-application.yml) |
 <!-- positions-end -->
@@ -168,6 +169,12 @@ Your application: `https://github.com/holdex/trial/issues/<your-issue-number>`
 | 4 | [HR: Partner (Entrepreneur in Residence): DWI INDRA YUWONO](https://github.com/holdex/trial/issues/1089) | 0 👍 |
 | 5 | [HR: Partner (Entrepreneur in Residence): Johanes Erico](https://github.com/holdex/trial/issues/1081) | 0 👍 |
 | 6 | [HR: Partner (Entrepreneur in Residence): Kustina Wardhani](https://github.com/holdex/trial/issues/1068) | 0 👍 |
+
+### Partnership Lead
+
+| # | Candidate | Reactions |
+|---|-----------|-----------|
+| 1 | [HR: Partnership Lead: Kirill Ermakovich](https://github.com/holdex/trial/issues/1263) | 0 👍 |
 
 ### Python Engineer
 
